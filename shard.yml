@@ -1,0 +1,10 @@
+name: ara3795
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Memory & Milestones Cycle Planner — plans cycles over milestone calendars from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync) (ARA 3795, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3795:
+    main: src/main.cr
